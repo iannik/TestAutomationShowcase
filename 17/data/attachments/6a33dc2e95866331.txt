@@ -1,0 +1,8 @@
+[14:58:25.373] --> REQUEST: POST https://restful-booker.herokuapp.com/booking
+    Body: {"firstname":"John","lastname":"Smith","totalprice":240,"depositpaid":true,"bookingdates":{"checkin":"2026-09-05","checkout":"2026-09-10"},"additionalneeds":"Breakfast"}
+[14:58:25.404] <-- RESPONSE: 200 OK
+    Body: {"bookingid":3887,"booking":{"firstname":"John","lastname":"Smith","totalprice":240,"depositpaid":true,"bookingdates":{"checkin":"2026-09-05","checkout":"2026-09-10"},"additionalneeds":"Breakfast"}}
+[14:58:25.404] --> REQUEST: PUT https://restful-booker.herokuapp.com/booking/3887
+    Body: {"firstname":"John","lastname":"Smith","totalprice":240,"depositpaid":true,"bookingdates":{"checkin":"2026-09-05","checkout":"2026-09-10"},"additionalneeds":"Breakfast"}
+[14:58:25.433] <-- RESPONSE: 403 Forbidden
+    Body: Forbidden
